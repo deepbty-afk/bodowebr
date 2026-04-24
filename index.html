@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heritage & Identity | The Boro Showcase</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loader"><div class="spinner"></div></div>
+
+<nav id="navbar" class="solid-nav">
+    <div class="logo">Roots &amp; Heritage</div>
+    <ul class="nav-links">
+        <li><button class="tab-link active" data-tab="home">Home</button></li>
+        <li><button class="tab-link" data-tab="about">Identity</button></li>
+        <li><button class="tab-link" data-tab="culture">Culture</button></li>
+        <li><button class="tab-link" data-tab="gallery">Gallery</button></li>
+        <li><button class="tab-link" data-tab="contact">Contact</button></li>
+        <li><button class="tab-link ai-nav-btn" data-tab="translate">🤖 AI</button></li>
+        <li><button class="tab-link feat-btn" data-tab="timeline">⏳ Timeline</button></li>
+        <li><button class="tab-link feat-btn" data-tab="map">🗺️ Map</button></li>
+        <li><button class="tab-link feat-btn" data-tab="story">📖 Story</button></li>
+        <li><button class="tab-link feat-btn" data-tab="music">Roots in Rhythm</button></li>
+    </ul>
+    <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<main id="tab-container">
+
+<div id="home" class="tab-pane active">
+    <header class="hero">
+        
+        <div class="yt-bg-wrapper">
+            <iframe 
+                src="https://www.youtube.com/embed/DQvpOICIoOk?autoplay=1&mute=1&controls=0&showinfo=0&rel=0&loop=1&playlist=DQvpOICIoOk&playsinline=1" 
+                frameborder="0" 
+                allow="autoplay; muted; encrypted-media" 
+                allowfullscreen>
+            </iframe>
+        </div>
+        
+        <div class="hero-overlay animated-overlay"></div>
+        <canvas id="lightning-canvas" class="lightning-canvas"></canvas>
+        <div id="rain-container"></div>
+        
+        <div class="hero-content dynamic-content">
+            <h1>THE BORO</h1>
+            <p>Discover the vibrant history, lifestyle, and spirit of our community.</p>
+            <button class="btn tab-link pulse-btn" data-tab="about">Explore Our Heritage</button>
+        </div>
+        
+    </header>
+</div>
+
+<div id="about" class="tab-pane">
+    <section class="section-padding identity-section">
+        <canvas id="identity-canvas" class="bg-canvas"></canvas>
+        <div class="identity-vignette tab-vignette"></div>
+        <div class="container z-content">
+            <div class="split-layout">
+                <div class="text-content glass-card dark-glass">
+                    <h2>Our Identity &amp; History</h2>
+                    <div class="divider"></div>
+                    <p>Rooted in the ancient landscapes, our tribe's history spans centuries. We are the guardians of the forests and rivers, preserving a way of life that honors the balance of nature. Our history is not just written; it is sung in our folklore and woven into our garments.</p>
+                    <p>Through generations, we have maintained our distinct language, spiritual practices, and communal values against the tides of modernity.</p>
+                </div>
+                <div class="image-content"><img src="dimapur.jpeg" alt="Tribal Elders"></div>
+            </div>
+        </div>
+    </section>
+</div>
+
+<div id="culture" class="tab-pane">
+    <section class="section-padding culture-section">
+        <canvas id="culture-canvas" class="bg-canvas"></canvas>
+        <div class="culture-vignette tab-vignette"></div>
+        <div class="container z-content">
+            <div class="text-center">
+                <h2 class="culture-heading">Culture &amp; Lifestyle</h2>
+                <div class="divider center"></div>
+                <p class="culture-sub">Explore the rich tapestry of our daily lives, traditions, and celebrations.</p>
+            </div>
+            <div class="sub-nav">
+                <button class="sub-tab-link active" data-subtab="wear">Traditional Wear</button>
+                <button class="sub-tab-link" data-subtab="food">Food &amp; Dishes</button>
+                <button class="sub-tab-link" data-subtab="festivals">Festivals</button>
+                <button class="sub-tab-link" data-subtab="instruments">Instruments</button>
+            </div>
+            <div class="sub-tab-container">
+                <div id="wear" class="sub-tab-pane active">
+                    <div class="split-layout">
+                        <div class="text-content glass-card dark-glass"><h3>Woven History</h3><p>Our traditional garments are more than just clothing; they are a canvas of our identity. Each pattern and color combination signifies different aspects of our life, from marital status and age to spiritual beliefs.</p><p>Using age-old techniques, our artisans hand-weave these textiles using natural dyes extracted from native roots, barks, and berries.</p></div>
+                        <div class="image-content"><img src="attire.jpg" alt="Traditional Wear"></div>
+                    </div>
+                </div>
+                <div id="food" class="sub-tab-pane">
+                    <div class="split-layout reverse">
+                        <div class="text-content glass-card dark-glass"><h3>Gifts of the Earth</h3><p>Our culinary heritage is deeply tied to the seasons and the forest. We rely on foraged herbs, indigenous grains, and sustainable hunting and gathering practices.</p><p>Meals are traditionally slow-cooked in earthen pots over open wood fires, infusing the food with a distinct, smoky flavor that nourishes both the body and the soul.</p></div>
+                        <div class="image-content"><img src="food.png" alt="Traditional Food"></div>
+                    </div>
+                </div>
+                <div id="festivals" class="sub-tab-pane">
+                    <div class="split-layout">
+                        <div class="text-content glass-card dark-glass"><h3>Cycles of Celebration</h3><p>Our calendar is marked by the lunar cycles and agricultural seasons. Festivals are times of immense joy, communal harmony, and spiritual reverence.</p><p>From the sowing of seeds to the great harvest, we celebrate with vibrant communal dances, elaborate feasts, and ceremonies honoring our ancestors and earth deities.</p></div>
+                        <div class="image-content"><img src="bwisagu.jpeg" alt="Festivals"></div>
+                    </div>
+                </div>
+                <div id="instruments" class="sub-tab-pane">
+                    <div class="split-layout reverse">
+                        <div class="text-content glass-card dark-glass"><h3>The Sound of Our Souls</h3><p>Music is the heartbeat of our community. Our traditional instruments are crafted directly from nature—using bamboo, animal hide, and hollowed wood.</p><p>The resonant beats of the tribal drum and the haunting melodies of the wooden flute are central to our rituals, used to call upon ancestors, cure ailments, and celebrate life's milestones.</p></div>
+                        <div class="image-content"><img src="damju.png" alt="Traditional Instruments"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+<div id="gallery" class="tab-pane">
+    <section class="gallery-section">
+        <canvas id="gallery-canvas" class="bg-canvas"></canvas>
+        <div class="gallery-vignette tab-vignette"></div>
+        <div class="container z-content">
+            <div class="gallery-hero-text text-center">
+                <p class="gallery-eyebrow">Our Visual Archive</p>
+                <h2 class="gallery-title">Visual Heritage</h2>
+                <div class="divider center"></div>
+                <p class="gallery-desc">A living record of faces, festivals, craft, and land — captured in light and time.</p>
+            </div>
+            <div class="gallery-filter-bar">
+                <button class="gf-btn active" data-filter="all">All</button>
+                <button class="gf-btn" data-filter="people">People</button>
+                <button class="gf-btn" data-filter="festivals">Festivals</button>
+                <button class="gf-btn" data-filter="crafts">Crafts</button>
+                <button class="gf-btn" data-filter="land">Land &amp; Nature</button>
+            </div>
+            <div class="gallery-masonry" id="gallery-grid">
+                <div class="gallery-item tall" data-cat="people"><img src="bodofa.jpeg" alt="Elder Portrait" loading="lazy"><div class="gallery-caption"><span class="gcap-tag">People</span><p>Elder Portrait</p></div></div>
+                <div class="gallery-item" data-cat="festivals"><img src="bwisagu.jpeg" alt="Bwisagu Festival" loading="lazy"><div class="gallery-caption"><span class="gcap-tag">Festivals</span><p>Bwisagu Celebration</p></div></div>
+                <div class="gallery-item" data-cat="crafts"><img src="GI tagged.jpeg" alt="GI Tagged Craft" loading="lazy"><div class="gallery-caption"><span class="gcap-tag">Crafts</span><p>GI-Tagged Textile</p></div></div>
+                <div class="gallery-item wide" data-cat="land"><img src="dimapur.jpeg" alt="Dimapur Landscape" loading="lazy"><div class="gallery-caption"><span class="gcap-tag">Land</span><p>Dimapur, Nagaland</p></div></div>
+                <div class="gallery-item" data-cat="crafts"><img src="attire.jpg" alt="Traditional Attire" loading="lazy"><div class="gallery-caption"><span class="gcap-tag">Crafts</span><p>Woven Attire</p></div></div>
+                <div class="gallery-item tall" data-cat="festivals"><img src="gall1t.jpg" alt="Gallery Moment" loading="lazy"><div class="gallery-caption"><span class="gcap-tag">Festivals</span><p>Community Gathering</p></div></div>
+                <div class="gallery-item" data-cat="people"><img src="dahal.jpg" alt="Dahal" loading="lazy"><div class="gallery-caption"><span class="gcap-tag">People</span><p>Faces of Heritage</p></div></div>
+                <div class="gallery-item" data-cat="crafts"><img src="damju.png" alt="Instrument" loading="lazy"><div class="gallery-caption"><span class="gcap-tag">Crafts</span><p>Damju — Traditional Instrument</p></div></div>
+                <div class="gallery-item wide" data-cat="festivals"><img src="food.png" alt="Traditional Food" loading="lazy"><div class="gallery-caption"><span class="gcap-tag">Festivals</span><p>Harvest Feast</p></div></div>
+                <div class="gallery-item wide" data-cat="people"><img src="bodoc.jpg" alt="Traditional Wear" loading="lazy"><div class="gallery-caption"><span class="gcap-tag">People</span><p>Bodo Couple</p></div></div>
+                <div class="gallery-item wide" data-cat="land"><img src="Siju_tree.jpg" alt="Bthou Bwrai" loading="lazy"><div class="gallery-caption"><span class="gcap-tag">Sijou</span><p>Bathou Bwrai</p></div></div>
+                <div class="gallery-item wide" data-cat="crafts"><img src="Aronai.jpg" alt="Aronai" loading="lazy"><div class="gallery-caption"><span class="gcap-tag">Aronai</span><p>Aronai</p></div></div>
+                <div class="gallery-item wide" data-cat="crafts"><img src="Agurguwai.jpg" alt="Agurguwai Dokhona" loading="lazy"><div class="gallery-caption"><span class="gcap-tag">Dokhona</span><p>Agurguwai Dokhona </p></div></div>
+                <div class="gallery-item wide" data-cat="crafts"><img src="kham.jpg" alt="Kham" loading="lazy"><div class="gallery-caption"><span class="gcap-tag">Damju</span><p>Kham</p></div></div>
+                <div class="gallery-item wide" data-cat="people"><img src="Bodo-Kachari_2.jpg" alt="Mwsani" loading="lazy"><div class="gallery-caption"><span class="gcap-tag">Dance</span><p>Tungri Sibnai</p></div></div>
+
+
+            </div>
+            <p class="gallery-count" id="gallery-count">Showing all 9 photographs</p>
+        </div>
+    </section>
+</div>
+
+<div id="contact" class="tab-pane">
+    <section class="contact-section">
+        <canvas id="contact-canvas" class="bg-canvas"></canvas>
+        <div class="video-wrapper">
+            <video id="bg-video" loop playsinline>
+                <source src="./myvdeforgit.mp4" type="video/mp4">
+            </video>
+            <button id="mute-btn" class="mute-btn" title="Toggle mute"><span class="mute-icon" id="mute-icon">🔊</span></button>
+        </div>
+        <div class="contact-content z-content">
+            <h2>Roots &amp; Heritage</h2>
+            <p>Preserving the past, inspiring the future.</p>
+            <h4>Connect With Us</h4>
+            <p style="margin-bottom:5px;">Email: barhungkabasumatary144@gmail.com</p>
+            <div class="social-icons"><a href="#">FB</a><a href="#">IG</a><a href="#">YT</a></div>
+        </div>
+        <div class="contact-footer z-content"><p>© 2026 Roots &amp; Heritage. Designed with cultural respect.</p></div>
+    </section>
+</div>
+
+<div id="translate" class="tab-pane">
+    <section class="chat-section">
+        <canvas id="chat-canvas" class="bg-canvas"></canvas>
+        <div class="chat-shell z-content">
+            <div class="chat-topbar">
+                <div class="chat-topbar-left">
+                    <div class="chat-avatar-wrap">
+                        <div class="chat-avatar" id="chat-avatar"><div class="ca-ring ca-ring-1"></div><div class="ca-ring ca-ring-2"></div><div class="ca-core">ब</div></div>
+                        <div class="chat-avatar-info"><span class="chat-bot-name">Boro AI</span><span class="chat-bot-status" id="chat-bot-status"><span class="status-dot"></span>Online</span></div>
+                    </div>
+                </div>
+                <div class="chat-topbar-right"><button class="chat-clear-all" id="chat-clear-all" title="Clear chat">⟳ New chat</button></div>
+            </div>
+            <div class="apikey-gate" id="apikey-gate">
+                <div class="apikey-inner">
+                    <div class="apikey-icon">🔑</div>
+                    <h3 class="apikey-title">Enter your Anthropic API Key</h3>
+                    <p class="apikey-desc">Your key is stored only in memory and never sent anywhere except directly to Anthropic's API.</p>
+                    <div class="apikey-row">
+                        <input type="password" id="apikey-input" class="apikey-field" placeholder="sk-ant-api03-…" autocomplete="off" spellcheck="false">
+                        <button class="apikey-btn" id="apikey-btn">Connect</button>
+                    </div>
+                    <p class="apikey-hint">Get your key at <a href="https://console.anthropic.com" target="_blank" rel="noopener">console.anthropic.com</a></p>
+                </div>
+            </div>
+            <div class="chat-messages" id="chat-messages" style="display:none"></div>
+            <div class="chat-suggestions" id="chat-suggestions" style="display:none">
+                <button class="csugg" data-q="Tell me about Bodo history and origin">🏛️ Bodo history</button>
+                <button class="csugg" data-q="What is the Bwisagu festival?">🎉 Bwisagu festival</button>
+                <button class="csugg" data-q="Teach me some basic Bodo words">📖 Bodo words</button>
+                <button class="csugg" data-q="What traditional foods do the Bodo people eat?">🍽️ Traditional food</button>
+                <button class="csugg" data-q="Tell me about Bodo traditional music">🎵 Music</button>
+                <button class="csugg" data-q="What is the significance of Bodo textiles?">🧵 Textiles</button>
+            </div>
+            <div class="chat-inputbar" id="chat-inputbar" style="display:none">
+                <textarea id="chat-input" class="chat-textarea" placeholder="Ask anything about Bodo culture, history, language…" rows="1"></textarea>
+                <button class="chat-send-btn" id="chat-send-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M22 2L11 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+            </div>
+        </div>
+    </section>
+</div>
+
+<div id="timeline" class="tab-pane">
+    <section class="tl-section">
+        <canvas id="tl-canvas" class="bg-canvas"></canvas>
+        <div class="tl-header z-content">
+            <p class="tl-eyebrow">2000 BCE — 2020 CE</p>
+            <h2 class="tl-heading">Heritage Timeline</h2>
+            <p class="tl-sub">← Drag to journey through centuries of Bodo history →</p>
+        </div>
+        <div class="tl-wrap z-content" id="tl-wrap">
+            <div class="tl-spine"></div>
+            <div class="tl-track" id="tl-track"></div>
+        </div>
+        <div class="tl-panel" id="tl-panel">
+            <button class="tl-panel-close" id="tl-panel-close">✕</button>
+            <div class="tl-panel-body" id="tl-panel-body"></div>
+        </div>
+    </section>
+</div>
+
+<div id="map" class="tab-pane">
+    <section class="map-section">
+        <canvas id="map-bg-canvas" class="bg-canvas"></canvas>
+        <div class="map-container z-content">
+            <div class="map-header text-center">
+                <p class="map-eyebrow">Bodoland Territorial Region · Assam, India</p>
+                <h2 class="map-heading">Interactive Cultural Map</h2>
+                <p class="map-sub">Hover over districts · Click for cultural deep-dive</p>
+            </div>
+            <div class="map-3d-wrap">
+                <div class="map-platform" id="map-platform">
+                    <canvas id="map-draw-canvas" class="map-draw-canvas"></canvas>
+                    <div class="dist-pin" id="pin-kokrajhar" style="--px:11%;--py:50%">
+                        <div class="pin-pulse" style="--pc:#C15B3D"></div><div class="pin-dot" style="background:#C15B3D;box-shadow:0 0 14px #C15B3D"></div>
+                        <span class="pin-label">Kokrajhar</span>
+                        <div class="pin-card">
+                            <div class="pin-card-top" style="background:linear-gradient(135deg,#C15B3D,#8A3A22)"><span>Kokrajhar</span><span class="pin-tag">BTR Capital</span></div>
+                            <div class="pin-card-body"><p>The political and cultural heart of Bodoland. Home to the BTC headquarters, vibrant Bwisagu celebrations, and famous silk weaving traditions.</p><div class="pin-facts"><span>🏛️ BTC Seat</span><span>🎭 Culture</span><span>🌾 Rice</span></div></div>
+                        </div>
+                    </div>
+                    <div class="dist-pin" id="pin-chirang" style="--px:33%;--py:40%">
+                        <div class="pin-pulse" style="--pc:#27ae60"></div><div class="pin-dot" style="background:#27ae60;box-shadow:0 0 14px #27ae60"></div>
+                        <span class="pin-label">Chirang</span>
+                        <div class="pin-card">
+                            <div class="pin-card-top" style="background:linear-gradient(135deg,#27ae60,#1a7a42)"><span>Chirang</span><span class="pin-tag">Forest District</span></div>
+                            <div class="pin-card-body"><p>Dense forests and rich biodiversity. Known for traditional Bodo weaving, bamboo crafts, and ancient Bathou shrines nestled deep in the woods.</p><div class="pin-facts"><span>🌿 Forest</span><span>🧵 Weaving</span><span>🎋 Bamboo</span></div></div>
+                        </div>
+                    </div>
+                    <div class="dist-pin" id="pin-baksa" style="--px:57%;--py:45%">
+                        <div class="pin-pulse" style="--pc:#3498db"></div><div class="pin-dot" style="background:#3498db;box-shadow:0 0 14px #3498db"></div>
+                        <span class="pin-label">Baksa</span>
+                        <div class="pin-card">
+                            <div class="pin-card-top" style="background:linear-gradient(135deg,#3498db,#1a5f8a)"><span>Baksa</span><span class="pin-tag">Wildlife Zone</span></div>
+                            <div class="pin-card-body"><p>Adjacent to UNESCO Manas National Park. Rich in wildlife, traditional fishing culture, folk music, and the sacred Bwisagu ponds.</p><div class="pin-facts"><span>🐅 Manas</span><span>🎵 Music</span><span>🐟 Rivers</span></div></div>
+                        </div>
+                    </div>
+                    <div class="dist-pin" id="pin-udalguri" style="--px:78%;--py:33%">
+                        <div class="pin-pulse" style="--pc:#9b59b6"></div><div class="pin-dot" style="background:#9b59b6;box-shadow:0 0 14px #9b59b6"></div>
+                        <span class="pin-label">Udalguri</span>
+                        <div class="pin-card">
+                            <div class="pin-card-top" style="background:linear-gradient(135deg,#9b59b6,#6c3483)"><span>Udalguri</span><span class="pin-tag">Hill Gateway</span></div>
+                            <div class="pin-card-body"><p>Bordering Bhutan — a vibrant cultural crossroads. Renowned for the Kherai Puja festival, Bagurumba dance, and mountain village traditions.</p><div class="pin-facts"><span>⛰️ Hills</span><span>💃 Dance</span><span>🙏 Kherai</span></div></div>
+                        </div>
+                    </div>
+                    <div class="map-river-line"><span>← Brahmaputra River →</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+<div id="story" class="tab-pane">
+    <section class="story-section">
+        <canvas id="story-canvas" class="story-canvas-full"></canvas>
+        <div class="story-fade-overlay" id="story-fade"></div>
+        <div class="story-hud">
+            <div class="story-hud-top">
+                <div class="story-title-block">
+                    <p class="story-eyebrow">A Bodo Folk Tale</p>
+                    <h3 class="story-scene-title" id="story-scene-title">Prologue</h3>
+                </div>
+                <div class="story-pbar-wrap">
+                    <div class="story-pbar"><div id="story-pfill" class="story-pfill"></div></div>
+                    <span id="story-pcount" class="story-pcount">1 / 6</span>
+                </div>
+            </div>
+            <div class="story-narration-box"><p id="story-narr" class="story-narr"></p></div>
+            <div class="story-nav-row">
+                <button class="story-nav-btn" id="s-prev">‹ Prev</button>
+                <div id="s-dots" class="s-dots"></div>
+                <button class="story-nav-btn story-nav-next" id="s-next">Next ›</button>
+            </div>
+        </div>
+    </section>
+</div>
+
+<div id="music" class="tab-pane">
+    <section class="dance-section">
+        <canvas id="dance-bg-canvas" class="bg-canvas"></canvas>
+
+        <div class="dance-shell z-content">
+            <div class="dance-header text-center">
+                <p class="dance-eyebrow">Traditional Bodo Culture</p>
+                <h2 class="dance-title">Dance & Performance</h2>
+                <p class="dance-desc">Bagurumba, Mwsanai, Bardwisikhla — the living art of the Boro people</p>
+            </div>
+
+            <div class="dance-layout">
+                <div class="dance-list" id="dance-list">
+
+
+
+                     <div class="dvid-item active" data-vid="CezNHhJBvzc" data-title="Bagurumba — The Butterfly Dance" data-desc="A powerful glimpse into the soul of the Boro people—where ancient rhythms, vibrant traditions, and unbreakable spirit come alive. This is more than a story; it’s a legacy that still breathes." data-tag="Bagurumba">
+                        <div class="dvid-thumb">
+                            <img src="https://img.youtube.com/vi/CezNHhJBvzc/mqdefault.jpg" alt="Bagurumba Dance">
+                            <div class="dvid-play-icon">▶</div>
+                        </div>
+                        <div class="dvid-info">
+                            <span class="dvid-tag">Documentary</span>
+                            <p class="dvid-title">Documentary — The Boro</p>
+                            <p class="dvid-meta">History · lifestyle</p>
+                        </div>
+                    </div>
+
+                    <div class="dvid-item active" data-vid="jJTmL1LrP3Q" data-title="Bagurumba — The Butterfly Dance" data-desc="The iconic Bodo folk dance performed by women in traditional Dokhona, mimicking the movement of butterflies and the flow of rivers." data-tag="Bagurumba">
+                        <div class="dvid-thumb">
+                            <img src="https://img.youtube.com/vi/jJTmL1LrP3Q/mqdefault.jpg" alt="Bagurumba Dance">
+                            <div class="dvid-play-icon">▶</div>
+                        </div>
+                        <div class="dvid-info">
+                            <span class="dvid-tag">Bagurumba</span>
+                            <p class="dvid-title">Bagurumba — The Butterfly Dance</p>
+                            <p class="dvid-meta">Traditional · Bwisagu Festival</p>
+                        </div>
+                    </div>
+
+                    <div class="dvid-item" data-vid="eLoZua_ISlU" data-title="Bwisagu Festival Dance" data-desc="Bwisagu is the spring harvest festival of the Bodo people, celebrated with vibrant community dances, feasts, and prayers to Bathou Bwrai." data-tag="Bwisagu">
+                        <div class="dvid-thumb">
+                            <img src="https://img.youtube.com/vi/eLoZua_ISlU/mqdefault.jpg" alt="Bwisagu Festival">
+                            <div class="dvid-play-icon">▶</div>
+                        </div>
+                        <div class="dvid-info">
+                            <span class="dvid-tag">Bwisagu</span>
+                            <p class="dvid-title">Bwisagu Festival Dance</p>
+                            <p class="dvid-meta">Festival · Spring Celebration</p>
+                        </div>
+                    </div>
+
+                    <div class="dvid-item" data-vid="h13MZChmB8k" data-title="Kherai Puja Dance Ritual" data-desc="The Kherai dance is a sacred ritual performed during the Kherai Puja — a ceremony honouring Bathou Bwrai and the earth deities of the Bodo faith." data-tag="Kherai">
+                        <div class="dvid-thumb">
+                            <img src="https://img.youtube.com/vi/h13MZChmB8k/mqdefault.jpg" alt="Kherai Puja">
+                            <div class="dvid-play-icon">▶</div>
+                        </div>
+                        <div class="dvid-info">
+                            <span class="dvid-tag">Kherai</span>
+                            <p class="dvid-title">Kherai Puja Dance Ritual</p>
+                            <p class="dvid-meta">Sacred · Spiritual Ceremony</p>
+                        </div>
+                    </div>
+
+                    <div class="dvid-item" data-vid="P1tYxGH-gjA" data-title="Bodo Cultural Programme" data-desc="A full cultural showcase of Bodo traditional arts — featuring group dances, costumes, music, and the proud display of Bodo heritage at a community event." data-tag="Cultural">
+                        <div class="dvid-thumb">
+                            <img src="https://img.youtube.com/vi/P1tYxGH-gjA/mqdefault.jpg" alt="Cultural Programme">
+                            <div class="dvid-play-icon">▶</div>
+                        </div>
+                        <div class="dvid-info">
+                            <span class="dvid-tag">Cultural</span>
+                            <p class="dvid-title">Bodo Cultural Programme</p>
+                            <p class="dvid-meta">Showcase · Community Event</p>
+                        </div>
+                    </div>
+
+                    <div class="dvid-item" data-vid="H4S5EKBobzY" data-title="Mwsanai — War Dance" data-desc="Mwsanai is the traditional Bodo war dance — performed with symbolic weapons, powerful footwork, and fierce expressions honouring ancestral warriors." data-tag="Mwsanai">
+                        <div class="dvid-thumb">
+                            <img src="https://img.youtube.com/vi/H4S5EKBobzY/mqdefault.jpg" alt="Mwsanai War Dance">
+                            <div class="dvid-play-icon">▶</div>
+                        </div>
+                        <div class="dvid-info">
+                            <span class="dvid-tag">Mwsanai</span>
+                            <p class="dvid-title">Mwsanai — War Dance</p>
+                            <p class="dvid-meta">Traditional · Warrior Heritage</p>
+                        </div>
+                    </div>
+
+                    <div class="dvid-item" data-vid="1ORaFx-devw" data-title="Bodo Folk Songs &amp; Dance" data-desc="A celebration of Bodo folk music and dance — soulful melodies on the Sifung flute and Kham drum accompany graceful traditional dance movements." data-tag="Folk">
+                        <div class="dvid-thumb">
+                            <img src="https://img.youtube.com/vi/1ORaFx-devw/mqdefault.jpg" alt="Folk Songs and Dance">
+                            <div class="dvid-play-icon">▶</div>
+                        </div>
+                        <div class="dvid-info">
+                            <span class="dvid-tag">Folk</span>
+                            <p class="dvid-title">Bodo Folk Songs &amp; Dance</p>
+                            <p class="dvid-meta">Music · Folk Tradition</p>
+                        </div>
+                    </div>
+
+                    <div class="dvid-item" data-vid="BVxFJnKCohI" data-title="Endi Ampwo Lunai — Silk Making" data-desc="Experience the traditional Bodo art of rearing Eri silkworms (Endi Ampwo) and hand-spinning natural silk threads to weave authentic traditional garments." data-tag="Lifestyle">
+                        <div class="dvid-thumb">
+                            <img src="https://img.youtube.com/vi/BVxFJnKCohI/mqdefault.jpg" alt="Silk Making">
+                            <div class="dvid-play-icon">▶</div>
+                        </div>
+                        <div class="dvid-info">
+                            <span class="dvid-tag">Lifestyle</span>
+                            <p class="dvid-title">Endi Ampwo Lunai — Silk Making</p>
+                            <p class="dvid-meta">Craft · Traditional Weaving</p>
+                        </div>
+                    </div>
+
+                    <div class="dvid-item" data-vid="3U66W9O2ktA" data-title="Bwisagu Documentary" data-desc="An insightful documentary on Bwisagu, the most significant spring harvest and new year festival of the Bodo community, filled with joyous dance and music." data-tag="Documentary">
+                        <div class="dvid-thumb">
+                            <img src="https://img.youtube.com/vi/3U66W9O2ktA/mqdefault.jpg" alt="Bwisagu Documentary">
+                            <div class="dvid-play-icon">▶</div>
+                        </div>
+                        <div class="dvid-info">
+                            <span class="dvid-tag">Documentary</span>
+                            <p class="dvid-title">Bwisagu Documentary</p>
+                            <p class="dvid-meta">Culture · Deep Dive</p>
+                        </div>
+                    </div>
+
+                    <div class="dvid-item" data-vid="m3Ies_v-e78" data-title="Kherai Tradition Documentary" data-desc="Explore the spiritual depth of the Bodo people in this documentary about Kherai — the sacred tradition of worshiping the supreme deity Bathou Bwrai." data-tag="Documentary">
+                        <div class="dvid-thumb">
+                            <img src="https://img.youtube.com/vi/m3Ies_v-e78/mqdefault.jpg" alt="Kherai Tradition">
+                            <div class="dvid-play-icon">▶</div>
+                        </div>
+                        <div class="dvid-info">
+                            <span class="dvid-tag">Documentary</span>
+                            <p class="dvid-title">Kherai Tradition Documentary</p>
+                            <p class="dvid-meta">Culture · Spiritual Heritage</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="dance-player-col">
+                    <div class="dance-frame-wrap">
+                        <div class="dance-frame-glow"></div>
+                        <div class="dance-iframe-container">
+                            <iframe
+                                id="dance-iframe"
+                                src="https://www.youtube.com/embed/jJTmL1LrP3Q?rel=0&modestbranding=1"
+                                title="Bodo Dance"
+                                frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                        <div class="dance-now-playing">
+                            <span class="dnp-tag" id="dnp-tag">Bagurumba</span>
+                            <p class="dnp-title" id="dnp-title">Bagurumba — The Butterfly Dance</p>
+                            <p class="dnp-desc" id="dnp-desc">The iconic Bodo folk dance performed by women in traditional Dokhona, mimicking the movement of butterflies and the flow of rivers.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+</div>
+
+</main>
+
+<div id="lightbox" class="lightbox">
+    <span class="close-lightbox">&times;</span>
+    <div class="lightbox-inner">
+        <img class="lightbox-content" id="lightbox-img">
+        <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+    <button class="lb-nav lb-prev" id="lb-prev">&#8249;</button>
+    <button class="lb-nav lb-next" id="lb-next">&#8250;</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
